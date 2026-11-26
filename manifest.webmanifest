@@ -1,0 +1,16 @@
+{
+  "name": "最後的訊號 — 太空迷航生存遊戲",
+  "short_name": "最後的訊號",
+  "description": "給中一生的 2D 太空迷航生存遊戲：管理資源、探索星圖、做出關鍵抉擇。",
+  "lang": "zh-Hant",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#070b16",
+  "theme_color": "#070b16",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon-maskable.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}

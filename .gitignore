@@ -1,0 +1,15 @@
+# 依賴與建置輸出
+node_modules/
+dist/
+build/
+.DS_Store
+Thumbs.db
+
+# 編輯器
+.vscode/
+.idea/
+*.swp
+
+# 本機暫存
+*.log
+.cache/

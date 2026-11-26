@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#070b16" />
+<meta name="description" content="《最後的訊號》— 給中一生的太空迷航 2D 生存遊戲" />
+<title>最後的訊號 · 太空迷航生存遊戲</title>
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="icon" href="icon.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div id="app">
+
+  <!-- ═══════════ 標題畫面 ═══════════ -->
+  <section class="screen screen--title is-active" id="screenTitle">
+    <canvas class="title-bg" id="titleBg"></canvas>
+    <div class="title-inner">
+      <p class="title-kicker">2187 · 木星外側 · 鐵冠帶</p>
+      <h1 class="game-title">最後的訊號</h1>
+      <p class="game-sub">THE LAST SIGNAL</p>
+      <div class="title-menu">
+        <button class="btn btn--primary" id="btnNew">新的航行</button>
+        <button class="btn" id="btnContinue" disabled>繼續航行</button>
+        <button class="btn btn--ghost" id="btnHowto">遊戲說明</button>
+      </div>
+      <p class="title-foot">回合制太空求生 · 離線可玩 · 約 30 分鐘一輪</p>
+    </div>
+  </section>
+
+  <!-- ═══════════ 主遊戲 ═══════════ -->
+  <section class="screen screen--game" id="screenGame">
+
+    <header class="hud">
+      <div class="hud__group">
+        <button class="icon-btn" id="btnMenu" aria-label="選單">≡</button>
+        <div class="daybox">
+          <span class="daybox__num" id="hudDay">1</span>
+          <span class="daybox__lbl">DAY</span>
+        </div>
+        <div class="chapter" id="hudChapter">第一章｜失散</div>
+      </div>
+      <div class="hud__res" id="hudRes"></div>
+      <div class="hud__group hud__group--end">
+        <button class="icon-btn" id="btnTech">裝備</button>
+        <button class="icon-btn" id="btnJournal">日誌</button>
+      </div>
+    </header>
+
+    <main class="stage">
+
+      <aside class="panel panel--side">
+        <div class="card card--loc">
+          <div class="loc__art" id="locArt"></div>
+          <div class="loc__body">
+            <h2 class="loc__name" id="locName">豆莢-7 逃生艙</h2>
+            <p class="loc__desc" id="locDesc"></p>
+          </div>
+        </div>
+
+        <div class="card card--buddy">
+          <div class="buddy" id="buddyFace"></div>
+          <div class="buddy__body">
+            <div class="buddy__name">小芽 <span class="buddy__trust" id="buddyTrust">信任 50</span></div>
+            <p class="buddy__line" id="buddyLine">……連線中</p>
+          </div>
+        </div>
+
+        <div class="card card--quest">
+          <h3 class="card__title">目前目標</h3>
+          <ul class="quest" id="questList"></ul>
+        </div>
+      </aside>
+
+      <section class="panel panel--main">
+        <nav class="viewtabs">
+          <button class="viewtab is-active" data-view="map">星圖</button>
+          <button class="viewtab" data-view="place">所在位置</button>
+        </nav>
+
+        <div class="view is-active" id="viewMap">
+          <div class="starmap" id="starMap">
+            <svg class="starmap__links" id="mapLinks" aria-hidden="true"></svg>
+          </div>
+          <p class="hint" id="mapHint">點擊相連的星點即可移動</p>
+        </div>
+
+        <div class="view" id="viewPlace">
+          <div class="actions" id="placeActions"></div>
+        </div>
+      </section>
+
+    </main>
+  </section>
+
+  <!-- ═══════════ 事件 / 對話彈窗 ═══════════ -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal__box" id="modalBox"></div>
+  </div>
+
+  <!-- ═══════════ 抽屜：日誌 / 裝備 / 選單 ═══════════ -->
+  <div class="drawer" id="drawer" hidden>
+    <div class="drawer__scrim" data-close="1"></div>
+    <div class="drawer__panel" id="drawerPanel"></div>
+  </div>
+
+  <!-- ═══════════ 浮動提示 ═══════════ -->
+  <div class="flash" id="flash"></div>
+
+</div>
+
+<script src="js/sprites.js"></script>
+<script src="js/data.js"></script>
+<script src="js/story.js"></script>
+<script src="js/rover.js"></script>
+<script src="js/game.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
