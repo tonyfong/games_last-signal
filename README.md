@@ -2,6 +2,11 @@
 
 > 給 12–14 歲的 2D 太空迷航生存遊戲。網頁版，可離線遊玩，可加到手機主畫面當 App 用。
 
+**▶ 線上遊玩：** https://tonyfong.github.io/games_last-signal/
+（手機請用瀏覽器選單 →「加入主畫面／安裝應用程式」，即可全螢幕遊玩並離線使用）
+
+**💬 給予回饋：** [Issues](https://github.com/tonyfong/games_last-signal/issues) ｜ [Discussions](https://github.com/tonyfong/games_last-signal/discussions)
+
 一個 14 歲的見習礦工被扯散在木星與土星之間，必須靠一部話多又不太靠譜的農業 AI「小芽」教她的求生知識活下來，並決定要不要回應那道可能救她、也可能騙她的訊號。
 
 ---
